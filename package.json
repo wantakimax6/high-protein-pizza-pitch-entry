@@ -1,0 +1,1 @@
+{"description":"make.fun entry: one short pitch for the 1 kg high-protein pizza","engines":{"node":">=22"},"license":"MIT","name":"high-protein-pizza-pitch-entry","scripts":{"start":"node main.ts","verify":"node verify.mjs"},"type":"module","version":"1.0.0"}
